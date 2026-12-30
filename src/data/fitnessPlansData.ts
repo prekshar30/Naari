@@ -1,0 +1,141 @@
+import { FitnessImprovementPlan } from '../types';
+
+export const sampleFitnessPlans: FitnessImprovementPlan[] = [
+  {
+    horizonDays: 30,
+    title: '30-Day Metabolic & Cycle Synchrony Foundation',
+    focusTheme: 'Restoring Insulin Sensitivity & Downregulating Evening Cortisol',
+    milestoneGoal: 'Normalize post-meal glucose excursions, establish consistent 7.5hr sleep hygiene, and introduce non-inflammatory strength movements.',
+    weeklyPhases: [
+      {
+        week: 'Week 1 (Days 1–7): Menstrual Decompression & Pelvic Ease',
+        focus: 'Gentle diaphragmatic breathing, pelvic clock tilts, and restorative yin yoga.',
+        cycleSyncGuidance: 'Menstrual Phase: Zero high-impact jumping or intense abdominal crunches. Prioritize lower back release.',
+        metabolicProtocol: 'Warm bone broth, sprouted lentils, and magnesium bisglycinate nightly.',
+        completed: true,
+      },
+      {
+        week: 'Week 2 (Days 8–14): Follicular Hypertrophy & Neuromuscular Priming',
+        focus: 'Progressive dumbbell squats, Romanian deadlifts, and brisk incline walking.',
+        cycleSyncGuidance: 'Follicular Phase: Estrogen rising. High muscle recovery rate and optimal pain tolerance.',
+        metabolicProtocol: 'Pair carbohydrates with plant proteins; ground flaxseed cycling.',
+        completed: true,
+      },
+      {
+        week: 'Week 3 (Days 15–21): Ovulatory Vitality & Power Intervals',
+        focus: 'Kettlebell swings, upper-body push-pull complex, and dynamic vinyasa flow.',
+        cycleSyncGuidance: 'Ovulatory Phase: Peak testosterone surge. Highest energy and confidence of the cycle.',
+        metabolicProtocol: 'Cruciferous vegetables (steamed broccoli, radishes) to support liver estrogen breakdown.',
+        completed: false,
+      },
+      {
+        week: 'Week 4 (Days 22–30): Luteal Pilates Sculpt & Nervous System Calming',
+        focus: 'Mat pilates, side-lying glute series, slow eccentric tempos, and 4-7-8 breathwork.',
+        cycleSyncGuidance: 'Luteal Phase: Progesterone peaking. Joints slightly more lax; avoid ballistic hyperextension.',
+        metabolicProtocol: 'Sunflower & sesame seeds with dark cacao to satisfy magnesium cravings.',
+        completed: false,
+      },
+    ],
+    pelvicHealthGuidance: {
+      pelvicTone: 'Hypertonic (Tight)',
+      directive: 'Focus on eccentric pelvic down-training (releasing tension) rather than aggressive Kegels. High-stress or painful cramps frequently cause reflex pelvic holding.',
+      exerciseName: 'Deep Supta Baddha Konasana (Reclined Bound Angle) with diaphragmatic 360-degree belly expansion.',
+      physioReferralRecommended: false,
+    },
+    beforeAndAfterMetrics: [
+      { metric: 'Morning Energy Score (1-10)', beforeValue: '4.5 / 10', currentValue: '7.8 / 10', targetValue: '8.5 / 10', trend: 'improving' },
+      { metric: 'Sleep Onset Latency', beforeValue: '42 mins', currentValue: '18 mins', targetValue: '< 15 mins', trend: 'improving' },
+      { metric: 'Day 1 Cramp Severity (0-5)', beforeValue: '4.2 / 5', currentValue: '2.0 / 5', targetValue: '< 1.5 / 5', trend: 'improving' },
+      { metric: 'Resting Heart Rate', beforeValue: '72 bpm', currentValue: '64 bpm', targetValue: '62-65 bpm', trend: 'improving' },
+    ],
+  },
+  {
+    horizonDays: 60,
+    title: '60-Day Strength & Ovulatory Resilience Protocol',
+    focusTheme: 'Ovarian Follicle Quality, Lean Muscle Accretion & Glycemic Homeostasis',
+    milestoneGoal: 'Sustain 4 days of progressive resistance training weekly, achieve biphasic ovulatory temperature spike, and stabilize ferritin above 40 ng/mL.',
+    weeklyPhases: [
+      {
+        week: 'Weeks 1–2: Progressive Compound Lift Mastery (RDLs, Overhead Press)',
+        focus: 'Targeting posterior chain and pelvic stabilizers with 3-second eccentric tempo.',
+        cycleSyncGuidance: 'Follicular load increase: Adding +2.5kg each session while RPE remains under 8.',
+        metabolicProtocol: 'Post-workout sattu smoothie or moong sprouts for rapid muscle protein synthesis.',
+        completed: false,
+      },
+      {
+        week: 'Weeks 3–4: Mid-Cycle Conditioning & VO2 Max Intervals',
+        focus: 'Short 20s sprint intervals with 60s recovery to elevate mitochondrial biogenesis.',
+        cycleSyncGuidance: 'Ovulatory window: Peak athletic stamina.',
+        metabolicProtocol: 'Electrolyte hydration with coconut water, pinch of pink salt, and fresh lemon.',
+        completed: false,
+      },
+      {
+        week: 'Weeks 5–6: Luteal Somatic Flow & Core Architecture',
+        focus: 'Pilates reformer simulator movements, bird-dogs, and transverse abdominis bracing.',
+        cycleSyncGuidance: 'Luteal phase: Shifting focus from max load to muscular endurance and spinal stability.',
+        metabolicProtocol: 'Sesame-sunflower seed cycling with turmeric golden milk before bed.',
+        completed: false,
+      },
+      {
+        week: 'Weeks 7–8: Menstrual Deload & Soft Tissue Regeneration',
+        focus: 'Foam rolling, somatic hip circles, and daily 30-minute nature walks in natural sunlight.',
+        cycleSyncGuidance: 'Menstrual bleed: Restorative deload.',
+        metabolicProtocol: 'Warm Ayurvedic vegetable stews and iron-rich lentils.',
+        completed: false,
+      },
+    ],
+    pelvicHealthGuidance: {
+      pelvicTone: 'Balanced',
+      directive: 'Maintain balanced coordination between diaphragm and pelvic floor during heavy lifts (exhale on exertion, never perform valsalva breath-holding).',
+      exerciseName: 'Exhale-on-effort Romanian Deadlift with neutral pelvic tilt.',
+      physioReferralRecommended: false,
+    },
+    beforeAndAfterMetrics: [
+      { metric: 'LH:FSH Pituitary Ratio', beforeValue: '2.6 : 1', currentValue: '1.4 : 1', targetValue: '1.0 - 1.5 : 1', trend: 'improving' },
+      { metric: 'Fasting Insulin', beforeValue: '12.4 µIU/mL', currentValue: '7.8 µIU/mL', targetValue: '< 8.0 µIU/mL', trend: 'improving' },
+      { metric: 'Serum Ferritin', beforeValue: '18.0 ng/mL', currentValue: '38.5 ng/mL', targetValue: '> 40.0 ng/mL', trend: 'improving' },
+      { metric: 'Squat 5-Rep Working Weight', beforeValue: '25 kg', currentValue: '42.5 kg', targetValue: '50 kg', trend: 'improving' },
+    ],
+  },
+  {
+    horizonDays: 90,
+    title: '90-Day Comprehensive Pelvic & Endocrine Mastery',
+    focusTheme: 'Permanent Neuroendocrine Balance, Bone Density & Vital Longevity',
+    milestoneGoal: 'Complete biological transformation: 3 consecutive regular ovulatory cycles (28 ± 1 day), optimal micronutrient stores, and deep mind-body autonomy.',
+    weeklyPhases: [
+      {
+        week: 'Month 1: Cellular Detoxification & Glycemic Calibration',
+        focus: 'Establishing daily 10,000 steps baseline, elimination of inflammatory seed oils, and seed cycling.',
+        cycleSyncGuidance: 'Cycle-synchronized movement across all 4 distinct phases.',
+        metabolicProtocol: 'Phase-specific Indian nutrition: Ragi, Palak, Moringa, and Sattu.',
+        completed: true,
+      },
+      {
+        week: 'Month 2: Neuromuscular Hypertrophy & Pelvic Stability',
+        focus: 'Progressive overload strength training paired with pelvic floor physical rehab.',
+        cycleSyncGuidance: 'Peak loads during follicular & ovulatory days; somatic recovery during luteal & menstrual.',
+        metabolicProtocol: 'Liposomal Vitamin D3 (2000 IU) and 40:1 Inositol twice daily.',
+        completed: true,
+      },
+      {
+        week: 'Month 3: Autonomous Biological Intuition & Peak Vitality',
+        focus: 'Effortless cycle-synced lifestyle where workouts, nutrition, and work tasks naturally align with internal rhythms.',
+        cycleSyncGuidance: 'Total hormonal synchrony with zero reliance on rigid rules.',
+        metabolicProtocol: 'Sustainable, joyful, intuitive anti-inflammatory nourishment.',
+        completed: false,
+      },
+    ],
+    pelvicHealthGuidance: {
+      pelvicTone: 'Balanced',
+      directive: 'Full physiological range of motion: ability to contract to 100% and relax completely to 0% on command.',
+      exerciseName: 'Graduated Pelvic Floor Elevator Breathing with Happy Baby decompression.',
+      physioReferralRecommended: false,
+    },
+    beforeAndAfterMetrics: [
+      { metric: 'Cycle Regularity Variance', beforeValue: '± 8.5 days', currentValue: '± 1.1 days', targetValue: '± 1.0 day', trend: 'improving' },
+      { metric: 'Premenstrual Fatigue Index', beforeValue: 'Severe (7/10)', currentValue: 'Mild (1.5/10)', targetValue: '< 1.0/10', trend: 'improving' },
+      { metric: 'Deep Sleep Percentage', beforeValue: '12 %', currentValue: '22 %', targetValue: '> 20 %', trend: 'improving' },
+      { metric: 'Overall Health Vitality Score', beforeValue: '58 / 100', currentValue: '92 / 100', targetValue: '> 90 / 100', trend: 'improving' },
+    ],
+  },
+];

@@ -1,0 +1,185 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #FAF8FE;
+    color: #2D253B;
+    overflow-x: hidden;
+  }
+  
+  h1, h2, h3, .font-serif {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+/* Luxury Glassmorphism with Lavender Hue & Depth */
+.glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(233, 222, 251, 0.8);
+  box-shadow: 0 10px 35px -5px rgba(131, 77, 224, 0.08), 0 4px 18px rgba(218, 68, 117, 0.03);
+}
+
+.glass-card-hover {
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.glass-card-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 24px 50px -12px rgba(131, 77, 224, 0.18), 0 8px 24px rgba(218, 68, 117, 0.08);
+  border-color: rgba(189, 158, 243, 0.95);
+}
+
+.glass-pill {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(215, 195, 248, 0.65);
+}
+
+.glass-lavender {
+  background: linear-gradient(135deg, rgba(244, 238, 253, 0.88) 0%, rgba(255, 255, 255, 0.92) 100%);
+  backdrop-filter: blur(24px);
+  border: 1px solid rgba(189, 158, 243, 0.5);
+  box-shadow: 0 12px 40px -8px rgba(131, 77, 224, 0.12);
+}
+
+.glass-dark {
+  background: rgba(26, 11, 48, 0.94);
+  backdrop-filter: blur(24px);
+  border: 1px solid rgba(189, 158, 243, 0.3);
+  color: #FFFFFF;
+  box-shadow: 0 20px 50px -10px rgba(15, 5, 30, 0.6);
+}
+
+/* Gradients with Lavender Dominance, Pastel Pink, Soft Butter Yellow & Ivory */
+.gradient-naari {
+  background: linear-gradient(135deg, #FAF8FE 0%, #F4EEFD 35%, #FDF4F7 70%, #FFFDE5 100%);
+}
+
+.gradient-lavender-pink {
+  background: linear-gradient(135deg, #834DE0 0%, #9E71EB 40%, #DA4475 100%);
+}
+
+.gradient-lavender-butter {
+  background: linear-gradient(135deg, #9E71EB 0%, #BA9BF1 50%, #FFE652 100%);
+}
+
+.gradient-subtle-lavender {
+  background: linear-gradient(135deg, rgba(131, 77, 224, 0.08) 0%, rgba(218, 68, 117, 0.06) 100%);
+}
+
+.gradient-mesh-animated {
+  background: radial-gradient(at 15% 15%, rgba(158, 113, 235, 0.28) 0px, transparent 48%),
+              radial-gradient(at 85% 15%, rgba(248, 208, 221, 0.3) 0px, transparent 50%),
+              radial-gradient(at 50% 85%, rgba(255, 249, 188, 0.25) 0px, transparent 48%),
+              radial-gradient(at 85% 85%, rgba(189, 158, 243, 0.22) 0px, transparent 50%);
+  background-size: 150% 150%;
+  animation: meshMove 16s ease-in-out infinite alternate;
+}
+
+@keyframes meshMove {
+  0% { background-position: 0% 0%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 50% 100%; }
+}
+
+/* Typography Gradient Spans */
+.text-gradient-lavender {
+  background: linear-gradient(135deg, #6C36CA 0%, #9E71EB 50%, #DA4475 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-gold {
+  background: linear-gradient(135deg, #D97706 0%, #F59E0B 50%, #FBBF24 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-rose {
+  background: linear-gradient(135deg, #BE185D 0%, #EC4899 50%, #F472B6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Micro-interaction Button with Shimmer & Glow */
+.btn-shimmer {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.btn-shimmer::before {
+  content: '';
+  position: absolute;
+  top: 0; left: -150%;
+  width: 100%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+  transition: left 0.8s ease;
+}
+.btn-shimmer:hover::before {
+  left: 150%;
+}
+.btn-shimmer:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -4px rgba(131, 77, 224, 0.35);
+}
+.btn-shimmer:active {
+  transform: scale(0.97);
+}
+
+/* Glowing Border Pulse */
+.glow-border {
+  position: relative;
+}
+.glow-border::after {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  background: linear-gradient(135deg, #834DE0, #F472B6, #FDE047, #834DE0);
+  background-size: 300% 300%;
+  animation: borderRotate 6s linear infinite;
+  z-index: -1;
+  opacity: 0.65;
+  filter: blur(4px);
+}
+
+@keyframes borderRotate {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Circular Progress Glow */
+.circle-glow {
+  filter: drop-shadow(0 0 8px rgba(158, 113, 235, 0.45));
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF8FE;
+}
+::-webkit-scrollbar-thumb {
+  background: #D7C3F8;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #BD9EF3;
+}
+
+/* Accessibility: Respect Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

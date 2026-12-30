@@ -1,0 +1,376 @@
+{
+  "preferences": {
+    "usr_live_e2e_check": {
+      "user_id": "usr_live_e2e_check",
+      "opt_in": true,
+      "pause_all": false,
+      "lock_screen_privacy": true,
+      "browser_push_enabled": true,
+      "email_delivery_enabled": false,
+      "email_address": "",
+      "quiet_hours_start": "22:00",
+      "quiet_hours_end": "07:30",
+      "max_per_day": 5,
+      "enabled_categories": {
+        "daily_checkin": true,
+        "period_symptom": true,
+        "fitness": true,
+        "nutrition_hydration": true,
+        "health_reports": true,
+        "weekly_wellness": true,
+        "upcoming_cycle": true
+      }
+    },
+    "usr_ananya_01": {
+      "user_id": "usr_ananya_01",
+      "opt_in": true,
+      "pause_all": false,
+      "lock_screen_privacy": true,
+      "browser_push_enabled": false,
+      "email_delivery_enabled": false,
+      "email_address": null,
+      "quiet_hours_start": "22:00",
+      "quiet_hours_end": "07:30",
+      "max_per_day": 3,
+      "enabled_categories": {
+        "daily_checkin": true,
+        "period_symptom": true,
+        "fitness": true,
+        "nutrition_hydration": true,
+        "health_reports": true,
+        "weekly_wellness": true,
+        "upcoming_cycle": true
+      }
+    }
+  },
+  "history": [
+    {
+      "id": "notif_2ea4f8c3ee",
+      "user_id": "usr_live_e2e_check",
+      "reminder_id": null,
+      "category": "upcoming_cycle",
+      "title": "Upcoming Cycle Preparation",
+      "message": "Hi Ananya, your estimated next cycle may start in about 2 day(s). Would you like to review your calendar or essentials?",
+      "lock_screen_preview": "You have a gentle wellness check-in waiting in Naari.",
+      "status": "skipped",
+      "user_action": "SKIP",
+      "action_date": "2099-01-15",
+      "target_page": "cycle",
+      "action_tool": null,
+      "action_args": {},
+      "delivered_channels": [
+        "in_app_inbox_queued"
+      ],
+      "unconfirmed_channels": [
+        {
+          "channel": "mobile_push",
+          "reason": "PUSH_WEBHOOK_URL not configured (in-app & browser notifications active)"
+        }
+      ],
+      "delivery_confirmed": true,
+      "external_push_confirmed": false,
+      "created_at": "2026-12-01T10:30:04.022814+00:00",
+      "responded_at": "2026-12-01T10:30:04.068162+00:00"
+    },
+    {
+      "id": "notif_15eed0adc0",
+      "user_id": "usr_live_e2e_check",
+      "reminder_id": null,
+      "category": "nutrition_hydration",
+      "title": "Gentle Hydration & Nourishment Check",
+      "message": "You're at 1.2L of your 2.5L hydration target today. Tap Yes to log a +0.25L glass of water or explore nourishing meals.",
+      "lock_screen_preview": "You have a gentle wellness check-in waiting in Naari.",
+      "status": "accepted",
+      "user_action": "YES",
+      "action_date": "2099-01-15",
+      "target_page": "nutrition",
+      "action_tool": "log_water_intake",
+      "action_args": {
+        "liters_to_add": 0.25
+      },
+      "delivered_channels": [
+        "in_app_inbox_queued"
+      ],
+      "unconfirmed_channels": [
+        {
+          "channel": "mobile_push",
+          "reason": "PUSH_WEBHOOK_URL not configured (in-app & browser notifications active)"
+        }
+      ],
+      "delivery_confirmed": true,
+      "external_push_confirmed": false,
+      "created_at": "2026-12-01T10:30:04.023665+00:00",
+      "responded_at": "2026-12-01T10:30:04.039709+00:00"
+    },
+    {
+      "id": "notif_c729d768d2",
+      "user_id": "usr_live_e2e_check",
+      "reminder_id": null,
+      "category": "daily_checkin",
+      "title": "Daily Gentle Check-In",
+      "message": "Happy Day 26 (Luteal phase), Ananya. Would you like a quick 10-second energy & mood check-in?",
+      "lock_screen_preview": "You have a gentle wellness check-in waiting in Naari.",
+      "status": "unread",
+      "user_action": null,
+      "action_date": "2099-01-15",
+      "target_page": "cycle",
+      "action_tool": "log_daily_symptom",
+      "action_args": {
+        "symptom": "Daily Mindful Check-In",
+        "mood": "serene"
+      },
+      "delivered_channels": [
+        "in_app_inbox_queued"
+      ],
+      "unconfirmed_channels": [
+        {
+          "channel": "mobile_push",
+          "reason": "PUSH_WEBHOOK_URL not configured (in-app & browser notifications active)"
+        }
+      ],
+      "delivery_confirmed": true,
+      "external_push_confirmed": false,
+      "created_at": "2026-12-01T10:30:04.024294+00:00",
+      "responded_at": null
+    },
+    {
+      "id": "notif_78d19148df",
+      "user_id": "usr_live_e2e_check",
+      "reminder_id": null,
+      "category": "period_symptom",
+      "title": "Cycle & Comfort Log",
+      "message": "Taking a moment to note cramps, flow, or comfort keeps your cycle insights personal. Open your calendar?",
+      "lock_screen_preview": "You have a gentle wellness check-in waiting in Naari.",
+      "status": "unread",
+      "user_action": null,
+      "action_date": "2099-01-15",
+      "target_page": "cycle",
+      "action_tool": null,
+      "action_args": {},
+      "delivered_channels": [
+        "in_app_inbox_queued"
+      ],
+      "unconfirmed_channels": [
+        {
+          "channel": "mobile_push",
+          "reason": "PUSH_WEBHOOK_URL not configured (in-app & browser notifications active)"
+        }
+      ],
+      "delivery_confirmed": true,
+      "external_push_confirmed": false,
+      "created_at": "2026-12-01T10:30:04.025067+00:00",
+      "responded_at": null
+    },
+    {
+      "id": "notif_4c25daa9bb",
+      "user_id": "usr_live_e2e_check",
+      "reminder_id": null,
+      "category": "fitness",
+      "title": "Cycle-Synced Movement Idea",
+      "message": "Your Luteal phase pairs nicely with calming Pilates or mobility work. Want to open your fitness plan?",
+      "lock_screen_preview": "You have a gentle wellness check-in waiting in Naari.",
+      "status": "snoozed",
+      "user_action": "LATER",
+      "action_date": "2099-01-15",
+      "target_page": "fitness",
+      "action_tool": null,
+      "action_args": {},
+      "delivered_channels": [
+        "in_app_inbox_queued"
+      ],
+      "unconfirmed_channels": [
+        {
+          "channel": "mobile_push",
+          "reason": "PUSH_WEBHOOK_URL not configured (in-app & browser notifications active)"
+        }
+      ],
+      "delivery_confirmed": true,
+      "external_push_confirmed": false,
+      "created_at": "2026-12-01T10:30:04.026123+00:00",
+      "responded_at": "2026-12-01T10:30:04.086710+00:00"
+    },
+    {
+      "id": "notif_ca3fdd010a",
+      "user_id": "usr_live_e2e_check",
+      "reminder_id": "sched_07ccf114f5",
+      "category": "daily_checkin",
+      "title": "Live Due Check-In",
+      "message": "Checking live due dispatch via Vite proxy.",
+      "lock_screen_preview": "You have a gentle wellness check-in waiting in Naari.",
+      "status": "unread",
+      "user_action": null,
+      "action_date": "2026-12-01",
+      "target_page": null,
+      "action_tool": null,
+      "action_args": {},
+      "delivered_channels": [
+        "in_app_inbox_queued"
+      ],
+      "unconfirmed_channels": [
+        {
+          "channel": "mobile_push",
+          "reason": "PUSH_WEBHOOK_URL not configured (in-app & browser notifications active)"
+        }
+      ],
+      "delivery_confirmed": true,
+      "external_push_confirmed": false,
+      "created_at": "2026-12-01T10:30:04.107732+00:00",
+      "responded_at": null
+    },
+    {
+      "id": "notif_cb04e56e11",
+      "user_id": "usr_ananya_01",
+      "reminder_id": null,
+      "category": "upcoming_cycle",
+      "title": "Upcoming Cycle Preparation",
+      "message": "Hi Ananya, your estimated next cycle may start in about 5 day(s). Would you like to review your calendar or essentials?",
+      "lock_screen_preview": "You have a gentle wellness check-in waiting in Naari.",
+      "status": "unread",
+      "user_action": null,
+      "action_date": "2026-12-01",
+      "target_page": "cycle",
+      "action_tool": null,
+      "action_args": {},
+      "delivered_channels": [
+        "in_app_inbox_queued"
+      ],
+      "unconfirmed_channels": [
+        {
+          "channel": "mobile_push",
+          "reason": "PUSH_WEBHOOK_URL not configured (in-app & browser notifications active)"
+        }
+      ],
+      "delivery_confirmed": true,
+      "external_push_confirmed": false,
+      "created_at": "2026-12-01T10:53:17.803798+00:00",
+      "responded_at": null
+    },
+    {
+      "id": "notif_3eb1058a50",
+      "user_id": "usr_ananya_01",
+      "reminder_id": null,
+      "category": "nutrition_hydration",
+      "title": "Gentle Hydration & Nourishment Check",
+      "message": "You're at 2.2L of your 2.7L hydration target today. Tap Yes to log a +0.25L glass of water or explore nourishing meals.",
+      "lock_screen_preview": "You have a gentle wellness check-in waiting in Naari.",
+      "status": "unread",
+      "user_action": null,
+      "action_date": "2026-12-01",
+      "target_page": "nutrition",
+      "action_tool": "log_water_intake",
+      "action_args": {
+        "liters_to_add": 0.25
+      },
+      "delivered_channels": [
+        "in_app_inbox_queued"
+      ],
+      "unconfirmed_channels": [
+        {
+          "channel": "mobile_push",
+          "reason": "PUSH_WEBHOOK_URL not configured (in-app & browser notifications active)"
+        }
+      ],
+      "delivery_confirmed": true,
+      "external_push_confirmed": false,
+      "created_at": "2026-12-01T10:53:17.809003+00:00",
+      "responded_at": null
+    },
+    {
+      "id": "notif_f33c06d141",
+      "user_id": "usr_ananya_01",
+      "reminder_id": null,
+      "category": "daily_checkin",
+      "title": "Daily Gentle Check-In",
+      "message": "Happy Day 24 (Luteal phase), Ananya. Would you like a quick 10-second energy & mood check-in?",
+      "lock_screen_preview": "You have a gentle wellness check-in waiting in Naari.",
+      "status": "unread",
+      "user_action": null,
+      "action_date": "2026-12-01",
+      "target_page": "cycle",
+      "action_tool": "log_daily_symptom",
+      "action_args": {
+        "symptom": "Daily Mindful Check-In",
+        "mood": "serene"
+      },
+      "delivered_channels": [
+        "in_app_inbox_queued"
+      ],
+      "unconfirmed_channels": [
+        {
+          "channel": "mobile_push",
+          "reason": "PUSH_WEBHOOK_URL not configured (in-app & browser notifications active)"
+        }
+      ],
+      "delivery_confirmed": true,
+      "external_push_confirmed": false,
+      "created_at": "2026-12-01T10:53:17.813835+00:00",
+      "responded_at": null
+    },
+    {
+      "id": "notif_679afb7ddd",
+      "user_id": "usr_live_e2e_check",
+      "reminder_id": "sched_cdd538d240",
+      "category": "fitness",
+      "title": "Cycle-Synced Movement Idea",
+      "message": "Your Luteal phase pairs nicely with calming Pilates or mobility work. Want to open your fitness plan?",
+      "lock_screen_preview": "You have a gentle wellness check-in waiting in Naari.",
+      "status": "unread",
+      "user_action": null,
+      "action_date": "2026-12-01",
+      "target_page": "fitness",
+      "action_tool": null,
+      "action_args": {},
+      "delivered_channels": [
+        "in_app_inbox_queued"
+      ],
+      "unconfirmed_channels": [
+        {
+          "channel": "mobile_push",
+          "reason": "PUSH_WEBHOOK_URL not configured (in-app & browser notifications active)"
+        }
+      ],
+      "delivery_confirmed": true,
+      "external_push_confirmed": false,
+      "created_at": "2026-12-01T11:15:04.950090+00:00",
+      "responded_at": null
+    }
+  ],
+  "scheduled": [
+    {
+      "id": "sched_cdd538d240",
+      "user_id": "usr_live_e2e_check",
+      "category": "fitness",
+      "title": "Cycle-Synced Movement Idea",
+      "message": "Your Luteal phase pairs nicely with calming Pilates or mobility work. Want to open your fitness plan?",
+      "target_page": "fitness",
+      "action_tool": null,
+      "action_args": {},
+      "due_at": "2026-12-01T11:15:04.086731+00:00",
+      "status": "dispatched",
+      "delivery_channels": [
+        "in_app_inbox_queued"
+      ],
+      "delivery_confirmed": true,
+      "delivery_detail": "Dispatched at 2026-12-01T11:15:04.947637+00:00 via in_app_inbox_queued",
+      "created_at": "2026-12-01T10:30:04.087012+00:00"
+    },
+    {
+      "id": "sched_07ccf114f5",
+      "user_id": "usr_live_e2e_check",
+      "category": "daily_checkin",
+      "title": "Live Due Check-In",
+      "message": "Checking live due dispatch via Vite proxy.",
+      "target_page": null,
+      "action_tool": null,
+      "action_args": {},
+      "due_at": "2026-12-01T10:28:04.095037+00:00",
+      "status": "dispatched",
+      "delivery_channels": [
+        "in_app_inbox_queued"
+      ],
+      "delivery_confirmed": true,
+      "delivery_detail": "Dispatched at 2026-12-01T10:30:04.107615+00:00 via in_app_inbox_queued",
+      "created_at": "2026-12-01T10:30:04.099218+00:00"
+    }
+  ]
+}
